@@ -96,8 +96,8 @@ UID:gmat-holiday-5@local
 DTSTAMP:20261218T070000Z
 DTSTART;TZID=America/Chicago:20261221T140000
 DTEND;TZID=America/Chicago:20261221T151500
-SUMMARY:GMAT 1/3: warm-up + timed 21 mediums
-DESCRIPTION:5-min warm-up\, then 21 medium questions\, 45 minutes\, no pausing. Then 20 min reviewing every miss.
+SUMMARY:GMAT 1/3: warm-up + working together and weighted average lessons
+DESCRIPTION:5-min warm-up\, then the working together lesson (work rates)\, the weighted average lesson (mixtures)\, and the last timed question of the counting and probability lesson. These come before the timed set.
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:GMAT block in 15 min
@@ -109,8 +109,8 @@ UID:gmat-holiday-6@local
 DTSTAMP:20261218T070000Z
 DTSTART;TZID=America/Chicago:20261221T154500
 DTEND;TZID=America/Chicago:20261221T164500
-SUMMARY:GMAT 2/3: hard mixed drill + redo
-DESCRIPTION:A hard mixed drill (about 25 min)\, then redo your misses on problem structure.
+SUMMARY:GMAT 2/3: timed set of medium questions
+DESCRIPTION:One timed set of medium questions (about 39 minutes\, no pausing). Then review every miss.
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:GMAT block in 15 min
@@ -122,8 +122,8 @@ UID:gmat-holiday-7@local
 DTSTAMP:20261218T070000Z
 DTSTART;TZID=America/Chicago:20261221T171500
 DTEND;TZID=America/Chicago:20261221T180000
-SUMMARY:GMAT 3/3: redo translation misses
-DESCRIPTION:Redo your word-problem translation misses.
+SUMMARY:GMAT 3/3: hard drill + redo misses
+DESCRIPTION:A short hard mixed drill\, then redo the questions you missed today.
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:GMAT block in 15 min
@@ -357,7 +357,7 @@ DTSTAMP:20261218T070000Z
 DTSTART;TZID=America/Chicago:20261221T210000
 DTEND;TZID=America/Chicago:20261221T230000
 SUMMARY:GMAT evening: redo the day's misses
-DESCRIPTION:Redo the misses from the timed mediums\, then today's drill misses.
+DESCRIPTION:Redo the misses from the timed set of medium questions\, then today's drill misses. If time is left\, the factors lesson.
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:GMAT block in 15 min
