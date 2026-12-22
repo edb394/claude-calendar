@@ -159,8 +159,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:gmat-holiday-10@local
 DTSTAMP:20261218T070000Z
-DTSTART;TZID=America/Chicago:20261222T183000
-DTEND;TZID=America/Chicago:20261222T191500
+DTSTART;TZID=America/Chicago:20261222T193000
+DTEND;TZID=America/Chicago:20261222T201500
 SUMMARY:GMAT: rewritten factors lesson
 DESCRIPTION:The average speed lesson is done. Now the rewritten factors lesson (it changed since you last saw it).
 BEGIN:VALARM
