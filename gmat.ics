@@ -161,8 +161,8 @@ UID:gmat-holiday-10@local
 DTSTAMP:20261218T070000Z
 DTSTART;TZID=America/Chicago:20261222T193000
 DTEND;TZID=America/Chicago:20261222T201500
-SUMMARY:GMAT: rewritten factors lesson
-DESCRIPTION:The average speed lesson is done. Now the rewritten factors lesson (it changed since you last saw it).
+SUMMARY:GMAT: new counting part, then factors lesson
+DESCRIPTION:The average speed lesson is done. First the new part of the counting and probability lesson (two separate kinds of choice\, and counting from a table)\, then the rewritten factors lesson (it changed since you last saw it).
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:GMAT block in 15 min
