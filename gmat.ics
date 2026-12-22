@@ -133,10 +133,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:gmat-holiday-8@local
 DTSTAMP:20261218T070000Z
-DTSTART;TZID=America/Chicago:20261222T140000
-DTEND;TZID=America/Chicago:20261222T150000
-SUMMARY:GMAT BASELINE: Exam 1 Quant section
-DESCRIPTION:Official Practice Exam 1\, Quant first\, 45 min\, real pacing rules (Q7 by 15 min\, Q14 by 30). Stop after Quant. No reviewing mid-test.
+DTSTART;TZID=America/Chicago:20261222T160000
+DTEND;TZID=America/Chicago:20261222T170000
+SUMMARY:GMAT BASELINE: Exam 1 Quant section (flexible)
+DESCRIPTION:Moved to this afternoon. Start whenever you are ready. Official Practice Exam 1\, Quant first\, 45 min\, real pacing rules (Q7 by 15 min\, Q14 by 30). Stop after Quant. No reviewing mid-test.
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:GMAT block in 15 min
@@ -146,8 +146,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:gmat-holiday-9@local
 DTSTAMP:20261218T070000Z
-DTSTART;TZID=America/Chicago:20261222T153000
-DTEND;TZID=America/Chicago:20261222T163000
+DTSTART;TZID=America/Chicago:20261222T171500
+DTEND;TZID=America/Chicago:20261222T181500
 SUMMARY:GMAT: review the baseline
 DESCRIPTION:Every miss and every question over 2:15. Tell Claude your score and times.
 BEGIN:VALARM
@@ -159,10 +159,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:gmat-holiday-10@local
 DTSTAMP:20261218T070000Z
-DTSTART;TZID=America/Chicago:20261222T170000
-DTEND;TZID=America/Chicago:20261222T181500
-SUMMARY:GMAT: average speed lesson + rewritten factors lesson
-DESCRIPTION:Do the average speed lesson first\, then the rewritten factors lesson (it changed since you last saw it).
+DTSTART;TZID=America/Chicago:20261222T183000
+DTEND;TZID=America/Chicago:20261222T191500
+SUMMARY:GMAT: rewritten factors lesson
+DESCRIPTION:The average speed lesson is done. Now the rewritten factors lesson (it changed since you last saw it).
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:GMAT block in 15 min
