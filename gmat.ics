@@ -193,16 +193,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gmat-holiday-11@local
-DTSTAMP:20261223T033500Z
-SEQUENCE:1
+DTSTAMP:20261223T080000Z
+SEQUENCE:2
 DTSTART;TZID=America/Chicago:20261223T213000
 DTEND;TZID=America/Chicago:20261223T220000
 SUMMARY:GMAT (work day): start the rewritten factors lesson
 DESCRIPTION:Af
- ter your 12-9 shift. 30 minutes: start the rewritten factors lesson\, or 
- the new part of the counting and probability lesson if you skipped it.
-BE
- GIN:VALARM
+ ter your 12-9 shift. 30 minutes: start the rewritten factors lesson.
+BEGI
+ N:VALARM
 ACTION:DISPLAY
 DESCRIPTION:GMAT block in 15 min
 TRIGGER:-PT15M
@@ -210,16 +209,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gmat-holiday-12@local
-DTSTAMP:20261223T033500Z
-SEQUENCE:1
+DTSTAMP:20261223T080000Z
+SEQUENCE:2
 DTSTART;TZID=America/Chicago:20261224T160000
-DTEND;TZID=America/Chicago:20261224T173000
-SUMMARY:GMAT: finish the factors lesson + rewritten percent and ratio less
- on (flexible)
-DESCRIPTION:Parents' day. Finish the rewritten factors less
- on\, then the rewritten percent and ratio lesson. No timed set today.
-BEG
- IN:VALARM
+DTEND;TZID=America/Chicago:20261224T170000
+SUMMARY:GMAT (travel day): finish the factors lesson (flexible)
+DESCRIPTIO
+ N:About 50 minutes: finish the rewritten factors lesson. Nothing else. If
+  this slips\, it moves to Monday morning and the 21-question set starts l
+ ater that day.
+BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:GMAT block in 15 min
 TRIGGER:-PT15M
@@ -227,13 +226,11 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gmat-holiday-13@local
-DTSTAMP:20261218T070000Z
+DTSTAMP:20261223T080000Z
 DTSTART;TZID=America/Chicago:20261225T140000
 DTEND;TZID=America/Chicago:20261225T141500
-SUMMARY:GMAT: 5-minute warm-up (+ finish percent and ratio lesson if neede
- d)
-DESCRIPTION:5-minute warm-up. If the percent and ratio lesson was not fini
- shed Thursday\, use any spare time to finish it. Flexible.
+SUMMARY:GMAT: 5-minute warm-up
+DESCRIPTION:5-minute warm-up only.
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:GMAT block in 15 min
@@ -242,29 +239,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gmat-holiday-14@local
-DTSTAMP:20261218T070000Z
+DTSTAMP:20261223T080000Z
 DTSTART;TZID=America/Chicago:20261226T140000
 DTEND;TZID=America/Chicago:20261226T150000
-SUMMARY:GMAT 1/2: warm-up + first timed set of medium questions (flexible)
+SUMMARY:GMAT: percent and ratio lesson (flexible)
+DESCRIPTION:About an hou
+ r: the rewritten percent and ratio lesson. Nothing else. If this slips\, 
+ it moves to Monday morning and the 21-question set starts later that day.
  
-DESCRIPTION:5-min warm-up\, then the first timed set of medium questions
-  (11 questions\, 24 minutes\, no pausing). Slide if plans change.
-BEGIN:V
- ALARM
-ACTION:DISPLAY
-DESCRIPTION:GMAT block in 15 min
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:gmat-holiday-15@local
-DTSTAMP:20261218T070000Z
-DTSTART;TZID=America/Chicago:20261226T160000
-DTEND;TZID=America/Chicago:20261226T164500
-SUMMARY:GMAT 2/2: redo what you missed in the first timed set (flexible)
-D
- ESCRIPTION:Redo every question you missed or took over 2:15 on in the tim
- ed set.
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:GMAT block in 15 min
@@ -273,29 +255,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gmat-holiday-16@local
-DTSTAMP:20261218T070000Z
+DTSTAMP:20261223T080000Z
 DTSTART;TZID=America/Chicago:20261227T140000
 DTEND;TZID=America/Chicago:20261227T150000
-SUMMARY:GMAT 1/2: warm-up + second timed set of medium questions (flexible
- )
-DESCRIPTION:5-min warm-up\, then the second timed set of medium questio
- ns (16 questions\, 34 minutes\, no pausing).
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:GMAT block in 15 min
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:gmat-holiday-17@local
-DTSTAMP:20261218T070000Z
-DTSTART;TZID=America/Chicago:20261227T160000
-DTEND;TZID=America/Chicago:20261227T164500
-SUMMARY:GMAT 2/2: redo what you missed in the second timed set (flexible)
+SUMMARY:GMAT: first timed set of medium questions + redo the misses (flexi
+ ble)
+DESCRIPTION:11 questions\, 24 minutes\, no pausing. Then redo every 
+ question you missed or took over 2:15 on. Nothing else. If this slips\, i
+ t moves to Monday morning and the 21-question set starts later that day.
 
- DESCRIPTION:Redo every question you missed or took over 2:15 on in the ti
- med set.
-BEGIN:VALARM
+ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:GMAT block in 15 min
 TRIGGER:-PT15M
@@ -303,14 +272,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gmat-holiday-18@local
-DTSTAMP:20261218T070000Z
-DTSTART;TZID=America/Chicago:20261228T140000
-DTEND;TZID=America/Chicago:20261228T150000
-SUMMARY:GMAT 1/2: first 21-question set\, new questions only (flexible)
-DE
- SCRIPTION:21 new questions\, 45 minutes\, no pausing. Claude loads it fir
- st. The lessons on probability\, counting\, work rates\, weighted average
- s and average speed come before it.
+DTSTAMP:20261223T080000Z
+DTSTART;TZID=America/Chicago:20261228T110000
+DTEND;TZID=America/Chicago:20261228T124500
+SUMMARY:GMAT: 1 new page in the whole-number equations lesson\, then the 2
+ 1-question set
+DESCRIPTION:Read the 1 new page at the end of the whole-nu
+ mber equations lesson. Then 21 new questions\, 45 minutes\, no pausing. T
+ hen go over every question you missed or took over 2:15 on. If anything f
+ rom Thursday\, Saturday or Sunday is not done\, do that first and take th
+ e set later today.
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:GMAT block in 15 min
@@ -319,14 +290,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gmat-holiday-19@local
-DTSTAMP:20261218T070000Z
-DTSTART;TZID=America/Chicago:20261228T160000
-DTEND;TZID=America/Chicago:20261228T164500
-SUMMARY:GMAT 2/2: go over the first 21-question set (flexible)
-DESCRIPTION
- :Go over every question you missed or took over 2:15 on in Monday's 21-qu
- estion set.
-BEGIN:VALARM
+DTSTAMP:20261223T080000Z
+DTSTART;TZID=America/Chicago:20261229T160000
+DTEND;TZID=America/Chicago:20261229T164500
+SUMMARY:GMAT: redo Monday's misses
+DESCRIPTION:Redo every question you mis
+ sed or took over 2:15 on in Monday's 21-question set. Evening free.
+BEGIN
+ :VALARM
 ACTION:DISPLAY
 DESCRIPTION:GMAT block in 15 min
 TRIGGER:-PT15M
@@ -334,14 +305,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gmat-holiday-20@local
-DTSTAMP:20261218T070000Z
-DTSTART;TZID=America/Chicago:20261229T140000
-DTEND;TZID=America/Chicago:20261229T144500
-SUMMARY:GMAT 1/2: redo Exam 1 question 17\, then Monday's misses (flexible
- )
-DESCRIPTION:5-min warm-up\, then redo Exam 1 question 17 (the committee
-  table question) in the app\, then redo the questions you missed in Monda
- y's 21-question set.
+DTSTAMP:20261223T080000Z
+DTSTART;TZID=America/Chicago:20261229T110000
+DTEND;TZID=America/Chicago:20261229T121500
+SUMMARY:GMAT: second timed set of medium questions + its misses
+DESCRIPTIO
+ N:16 questions\, 34 minutes\, no pausing. Then redo every question you mi
+ ssed or took over 2:15 on.
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:GMAT block in 15 min
@@ -350,12 +320,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gmat-holiday-21@local
-DTSTAMP:20261218T070000Z
-DTSTART;TZID=America/Chicago:20261229T160000
-DTEND;TZID=America/Chicago:20261229T164500
-SUMMARY:GMAT 2/2: timed counting and probability practice (flexible)
-DESCRIPTION:Timed counting and probability practice: 9 official questions\
- , 20 minutes\, no pausing. Then review every miss.
+DTSTAMP:20261223T080000Z
+DTSTART;TZID=America/Chicago:20261229T140000
+DTEND;TZID=America/Chicago:20261229T150000
+SUMMARY:GMAT: Exam 1 question 17\, then counting practice
+DESCRIPTION:Redo Exam 1 question 17 (the committee table question). Then t
+ imed counting and probability practice: 9 questions\, 20 minutes. Then go
+  over its misses.
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:GMAT block in 15 min
@@ -364,17 +335,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gmat-holiday-22@local
-DTSTAMP:20261218T070000Z
-DTSTART;TZID=America/Chicago:20261230T140000
-DTEND;TZID=America/Chicago:20261230T144500
-SUMMARY:GMAT: warm-up + redo every miss still open + look at the week's nu
- mbers (flexible)
-DESCRIPTION:5-min warm-up\, then use the Review my misse
- s card to redo every miss from this week that you have not cleared yet. T
- hen go through the week's numbers with Claude (timed sets\, the 21-questi
- on set\, topics still slow). Another timed set only if one is loaded.
-BEG
- IN:VALARM
+DTSTAMP:20261223T080000Z
+DTSTART;TZID=America/Chicago:20261230T133000
+DTEND;TZID=America/Chicago:20261230T143000
+SUMMARY:GMAT: redo open misses + look at the week's numbers
+DESCRIPTION:Us
+ e the Review my misses card to redo every miss you have not cleared. Then
+  look at the week's numbers with Claude. From 5 PM on is free.
+BEGIN:VALA
+ RM
 ACTION:DISPLAY
 DESCRIPTION:GMAT block in 15 min
 TRIGGER:-PT15M
@@ -426,31 +395,13 @@ TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:gmat-holiday-27@local
-DTSTAMP:20261218T070000Z
-DTSTART;TZID=America/Chicago:20261226T210000
-DTEND;TZID=America/Chicago:20261226T223000
-SUMMARY:GMAT evening: redo what's still open + read 1 new page in the whol
- e-number equations lesson (flexible)
-DESCRIPTION:Redo anything still miss
- ed or over 2:15 from the timed set. Then read the 1 new page at the end o
- f the whole-number equations lesson (it comes before Monday's set).
-BEGIN
- :VALARM
-ACTION:DISPLAY
-DESCRIPTION:GMAT block in 15 min
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:gmat-holiday-28@local
-DTSTAMP:20261218T070000Z
-DTSTART;TZID=America/Chicago:20261227T210000
-DTEND;TZID=America/Chicago:20261227T223000
-SUMMARY:GMAT evening: square roots lesson + its questions (flexible)
-DESCR
- IPTION:The square roots lesson (about an hour\, with its practice questio
- ns). It comes before Monday's timed set.
+DTSTAMP:20261223T080000Z
+DTSTART;TZID=America/Chicago:20261228T140000
+DTEND;TZID=America/Chicago:20261228T151000
+SUMMARY:GMAT: square roots lesson
+DESCRIPTION:About 1 hour 10: the square 
+ roots lesson with its practice questions.
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:GMAT block in 15 min
@@ -459,46 +410,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gmat-holiday-29@local
-DTSTAMP:20261218T070000Z
+DTSTAMP:20261223T080000Z
 DTSTART;TZID=America/Chicago:20261228T210000
-DTEND;TZID=America/Chicago:20261228T223000
-SUMMARY:GMAT evening: redo what you missed in Monday's 21-question set + r
- ead the new part of the counting lesson (flexible)
-DESCRIPTION:Redo the q
- uestions you missed in Monday's 21-question set. Then (if you have not ye
- t) read the new part of the counting and probability lesson in one sittin
- g\, 11 pages\, about 40 minutes. It comes before Tuesday's counting pract
- ice. Claude tells you if you are on pace to book the test.
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:GMAT block in 15 min
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:gmat-holiday-30@local
-DTSTAMP:20261218T070000Z
-DTSTART;TZID=America/Chicago:20261229T210000
-DTEND;TZID=America/Chicago:20261229T223000
-SUMMARY:GMAT evening: redo Tuesday's counting and probability misses (flex
- ible)
-DESCRIPTION:Redo what you missed in this afternoon's counting and p
- robability practice\, then re-read the pages of the new counting part tha
- t tripped you up.
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:GMAT block in 15 min
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:gmat-holiday-31@local
-DTSTAMP:20261218T070000Z
-DTSTART;TZID=America/Chicago:20261230T210000
-DTEND;TZID=America/Chicago:20261230T220000
-SUMMARY:GMAT evening: short misses review (flexible)
-DESCRIPTION:Light: a 
- short pass through the Review my misses card.
+DTEND;TZID=America/Chicago:20261228T214000
+SUMMARY:GMAT evening: new counting pages (if not read yet)
+DESCRIPTION:Abo
+ ut 40 minutes: the new part of the counting and probability lesson\, in o
+ ne sitting. It comes before Tuesday's counting practice.
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:GMAT block in 15 min
@@ -599,6 +517,20 @@ SUMMARY:Finish packing (Uber 5:40 AM)
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Packing in 15 min
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gmat-holiday-32@local
+DTSTAMP:20261223T080000Z
+DTSTART;TZID=America/Chicago:20261230T110000
+DTEND;TZID=America/Chicago:20261230T120000
+SUMMARY:GMAT: word problems lesson
+DESCRIPTION:About an hour: the lesson o
+ n turning word problems into equations.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:GMAT block in 15 min
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
