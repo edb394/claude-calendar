@@ -320,7 +320,7 @@ DTSTAMP:20261218T070000Z
 DTSTART;TZID=America/Chicago:20261230T140000
 DTEND;TZID=America/Chicago:20261230T144500
 SUMMARY:GMAT: warm-up + redo every miss still open + look at the week's numbers (flexible)
-DESCRIPTION:5-min warm-up\, then use the Review my misses card to redo every miss from this week that you have not cleared yet. Then go through the week's numbers with Claude (timed sets\, gate set\, topics still slow). Another timed set only if one is loaded.
+DESCRIPTION:5-min warm-up\, then use the Review my misses card to redo every miss from this week that you have not cleared yet. Then go through the week's numbers with Claude (timed sets\, the 21-question set\, topics still slow). Another timed set only if one is loaded.
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:GMAT block in 15 min
