@@ -306,8 +306,8 @@ UID:gmat-holiday-21@local
 DTSTAMP:20261218T070000Z
 DTSTART;TZID=America/Chicago:20261229T160000
 DTEND;TZID=America/Chicago:20261229T164500
-SUMMARY:GMAT 2/2: more counting and probability practice (flexible)
-DESCRIPTION:More official counting and probability practice questions. Review every miss afterwards.
+SUMMARY:GMAT 2/2: timed counting and probability practice (flexible)
+DESCRIPTION:Timed counting and probability practice: 9 official questions\, 20 minutes\, no pausing. Then review every miss.
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:GMAT block in 15 min
@@ -397,8 +397,8 @@ UID:gmat-holiday-29@local
 DTSTAMP:20261218T070000Z
 DTSTART;TZID=America/Chicago:20261228T210000
 DTEND;TZID=America/Chicago:20261228T223000
-SUMMARY:GMAT evening: redo what you missed in Monday's 21-question set (flexible)
-DESCRIPTION:Redo the questions you missed in Monday's 21-question set. Claude tells you if you are on pace to book the test.
+SUMMARY:GMAT evening: redo what you missed in Monday's 21-question set + read the rest of the counting lesson's new part (flexible)
+DESCRIPTION:Redo the questions you missed in Monday's 21-question set. Then read any of the new part of the counting and probability lesson (11 pages) you have not read yet\; it comes before Tuesday's counting practice. Claude tells you if you are on pace to book the test.
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:GMAT block in 15 min
