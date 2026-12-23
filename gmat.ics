@@ -267,8 +267,8 @@ UID:gmat-holiday-18@local
 DTSTAMP:20261218T070000Z
 DTSTART;TZID=America/Chicago:20261228T140000
 DTEND;TZID=America/Chicago:20261228T150000
-SUMMARY:GMAT 1/2: first gate set\, 16 new questions (flexible)
-DESCRIPTION:16 new questions\, 34 minutes\, no pausing. Claude loads it first. The lessons on probability\, counting\, work rates\, weighted averages and average speed come before it.
+SUMMARY:GMAT 1/2: first gate set\, 21 new questions (flexible)
+DESCRIPTION:21 new questions\, 45 minutes\, no pausing. Claude loads it first. The lessons on probability\, counting\, work rates\, weighted averages and average speed come before it.
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:GMAT block in 15 min
