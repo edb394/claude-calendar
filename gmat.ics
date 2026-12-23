@@ -385,7 +385,7 @@ DTSTAMP:20261218T070000Z
 DTSTART;TZID=America/Chicago:20261227T210000
 DTEND;TZID=America/Chicago:20261227T223000
 SUMMARY:GMAT evening: square roots lesson + its questions (flexible)
-DESCRIPTION:The short square roots lesson\, then its practice questions. It comes before Monday's timed set.
+DESCRIPTION:The square roots lesson (about an hour\, with its practice questions). It comes before Monday's timed set.
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:GMAT block in 15 min
