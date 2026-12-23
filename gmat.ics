@@ -161,8 +161,8 @@ UID:gmat-holiday-10@local
 DTSTAMP:20261218T070000Z
 DTSTART;TZID=America/Chicago:20261222T193000
 DTEND;TZID=America/Chicago:20261222T201500
-SUMMARY:GMAT: new counting part, then factors lesson
-DESCRIPTION:The average speed lesson is done. First the new part of the counting and probability lesson (two separate kinds of choice\, and counting from a table)\, then the rewritten factors lesson (it changed since you last saw it).
+SUMMARY:GMAT: new part of the counting lesson (optional)
+DESCRIPTION:Optional, if you are still up after packing: the new part of the counting and probability lesson (11 pages\, about 40 minutes). Otherwise the factors lesson comes next.
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:GMAT block in 15 min
@@ -358,8 +358,8 @@ UID:gmat-holiday-26@local
 DTSTAMP:20261218T070000Z
 DTSTART;TZID=America/Chicago:20261222T210000
 DTEND;TZID=America/Chicago:20261222T223000
-SUMMARY:GMAT evening: warm-up + rewritten percent and ratio lesson
-DESCRIPTION:5-min warm-up\, then the rewritten percent and ratio lesson (it changed since you last did it). If the counting part or factors lesson from earlier tonight is not finished\, finish that first.
+SUMMARY:GMAT evening: new part of the counting lesson (optional)
+DESCRIPTION:Optional\, if you are up after packing: the new part of the counting and probability lesson. Otherwise the rewritten factors lesson is next (Wednesday 9:30 PM).
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:GMAT block in 15 min
@@ -371,8 +371,8 @@ UID:gmat-holiday-27@local
 DTSTAMP:20261218T070000Z
 DTSTART;TZID=America/Chicago:20261226T210000
 DTEND;TZID=America/Chicago:20261226T223000
-SUMMARY:GMAT evening: redo what's still open + read 3 new lesson pages (flexible)
-DESCRIPTION:Redo anything still missed or over 2:15 from the timed set. Then read the 3 new lesson pages: two at the end of the factors lesson and one at the end of the whole-number equations lesson (they come before Monday's set).
+SUMMARY:GMAT evening: redo what's still open + read 1 new lesson page (flexible)
+DESCRIPTION:Redo anything still missed or over 2:15 from the timed set. Then read the 1 new page at the end of the whole-number equations lesson (it comes before Monday's set).
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:GMAT block in 15 min
@@ -398,7 +398,7 @@ DTSTAMP:20261218T070000Z
 DTSTART;TZID=America/Chicago:20261228T210000
 DTEND;TZID=America/Chicago:20261228T223000
 SUMMARY:GMAT evening: redo what you missed in Monday's 21-question set + read the new part of the counting lesson (flexible)
-DESCRIPTION:Redo the questions you missed in Monday's 21-question set. Then (if you have not yet) read the new part of the counting and probability lesson in one sitting\, 11 pages\, about 40 minutes: tap Read the new part in the app. It comes before Tuesday's counting practice. Claude tells you if you are on pace to book the test.
+DESCRIPTION:Redo the questions you missed in Monday's 21-question set. Then (if you have not yet) read the new part of the counting and probability lesson in one sitting\, 11 pages\, about 40 minutes. It comes before Tuesday's counting practice. Claude tells you if you are on pace to book the test.
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:GMAT block in 15 min
