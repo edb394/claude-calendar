@@ -294,7 +294,7 @@ DTSTAMP:20261218T070000Z
 DTSTART;TZID=America/Chicago:20261229T140000
 DTEND;TZID=America/Chicago:20261229T144500
 SUMMARY:GMAT 1/2: redo Exam 1 question 17\, then Monday's misses (flexible)
-DESCRIPTION:5-min warm-up\, then redo Exam 1 question 17 (the committee table question) in the app\, then redo the questions you missed in Monday's timed set.
+DESCRIPTION:5-min warm-up\, then redo Exam 1 question 17 (the committee table question) in the app\, then redo the questions you missed in Monday's 21-question set.
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:GMAT block in 15 min
@@ -411,7 +411,7 @@ DTSTAMP:20261218T070000Z
 DTSTART;TZID=America/Chicago:20261229T210000
 DTEND;TZID=America/Chicago:20261229T223000
 SUMMARY:GMAT evening: redo Tuesday's counting and probability misses (flexible)
-DESCRIPTION:Redo what you missed in this afternoon's counting and probability practice\, then re-read the new counting part of the lesson (two kinds of choice\, and tables).
+DESCRIPTION:Redo what you missed in this afternoon's counting and probability practice\, then re-read the pages of the new counting part that tripped you up.
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:GMAT block in 15 min
