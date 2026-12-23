@@ -372,7 +372,7 @@ DTSTAMP:20261218T070000Z
 DTSTART;TZID=America/Chicago:20261226T210000
 DTEND;TZID=America/Chicago:20261226T223000
 SUMMARY:GMAT evening: redo misses from the timed medium sets (flexible)
-DESCRIPTION:Redo anything still missed or over 2:15 from the two timed sets of medium questions.
+DESCRIPTION:Redo anything still missed or over 2:15 from the two timed sets of medium questions. Then read the 3 new lesson pages: two at the end of the factors lesson and one at the end of the whole-number equations lesson (they come before Monday's timed set).
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:GMAT block in 15 min
