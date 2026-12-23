@@ -413,11 +413,12 @@ UID:gmat-holiday-29@local
 DTSTAMP:20261223T080000Z
 DTSTART;TZID=America/Chicago:20261228T210000
 DTEND;TZID=America/Chicago:20261228T214000
-SUMMARY:GMAT evening: new counting pages (if not read yet)
-DESCRIPTION:Abo
- ut 40 minutes: the new part of the counting and probability lesson\, in o
- ne sitting. It comes before Tuesday's counting practice.
-BEGIN:VALARM
+SUMMARY:GMAT evening: new part of the counting lesson (if not read yet)
+DE
+ SCRIPTION:About 40 minutes: the new part of the counting and probability 
+ lesson\, in one sitting. It comes before Tuesday's counting practice.
+BEG
+ IN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:GMAT block in 15 min
 TRIGGER:-PT15M
