@@ -267,7 +267,7 @@ UID:gmat-holiday-18@local
 DTSTAMP:20261218T070000Z
 DTSTART;TZID=America/Chicago:20261228T140000
 DTEND;TZID=America/Chicago:20261228T150000
-SUMMARY:GMAT 1/2: first gate set\, 21 new questions (flexible)
+SUMMARY:GMAT 1/2: first 21-question set\, new questions only (flexible)
 DESCRIPTION:21 new questions\, 45 minutes\, no pausing. Claude loads it first. The lessons on probability\, counting\, work rates\, weighted averages and average speed come before it.
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -280,8 +280,8 @@ UID:gmat-holiday-19@local
 DTSTAMP:20261218T070000Z
 DTSTART;TZID=America/Chicago:20261228T160000
 DTEND;TZID=America/Chicago:20261228T164500
-SUMMARY:GMAT 2/2: review the first gate set (flexible)
-DESCRIPTION:Go over every question you missed or took over 2:15 on in the gate set.
+SUMMARY:GMAT 2/2: go over the first 21-question set (flexible)
+DESCRIPTION:Go over every question you missed or took over 2:15 on in Monday's 21-question set.
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:GMAT block in 15 min
@@ -319,7 +319,7 @@ UID:gmat-holiday-22@local
 DTSTAMP:20261218T070000Z
 DTSTART;TZID=America/Chicago:20261230T140000
 DTEND;TZID=America/Chicago:20261230T144500
-SUMMARY:GMAT: warm-up + redo every miss still open + look at the week\'s numbers (flexible)
+SUMMARY:GMAT: warm-up + redo every miss still open + look at the week's numbers (flexible)
 DESCRIPTION:5-min warm-up\, then use the Review my misses card to redo every miss from this week that you have not cleared yet. Then go through the week's numbers with Claude (timed sets\, gate set\, topics still slow). Another timed set only if one is loaded.
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -397,8 +397,8 @@ UID:gmat-holiday-29@local
 DTSTAMP:20261218T070000Z
 DTSTART;TZID=America/Chicago:20261228T210000
 DTEND;TZID=America/Chicago:20261228T223000
-SUMMARY:GMAT evening: redo gate set misses (flexible)
-DESCRIPTION:Redo the questions you missed in the gate set. Claude tells you if you are on pace to book the test.
+SUMMARY:GMAT evening: redo what you missed in Monday's 21-question set (flexible)
+DESCRIPTION:Redo the questions you missed in Monday's 21-question set. Claude tells you if you are on pace to book the test.
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:GMAT block in 15 min
