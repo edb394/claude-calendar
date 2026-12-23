@@ -397,8 +397,8 @@ UID:gmat-holiday-29@local
 DTSTAMP:20261218T070000Z
 DTSTART;TZID=America/Chicago:20261228T210000
 DTEND;TZID=America/Chicago:20261228T223000
-SUMMARY:GMAT evening: redo what you missed in Monday's 21-question set + read the rest of the counting lesson's new part (flexible)
-DESCRIPTION:Redo the questions you missed in Monday's 21-question set. Then read any of the new part of the counting and probability lesson (11 pages) you have not read yet\; it comes before Tuesday's counting practice. Claude tells you if you are on pace to book the test.
+SUMMARY:GMAT evening: redo what you missed in Monday's 21-question set + read the new part of the counting lesson (flexible)
+DESCRIPTION:Redo the questions you missed in Monday's 21-question set. Then (if you have not yet) read the new part of the counting and probability lesson in one sitting\, 11 pages\, about 40 minutes: tap Read the new part in the app. It comes before Tuesday's counting practice. Claude tells you if you are on pace to book the test.
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:GMAT block in 15 min
