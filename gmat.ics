@@ -176,7 +176,7 @@ SEQUENCE:1
 DTSTART;TZID=America/Chicago:20261223T213000
 DTEND;TZID=America/Chicago:20261223T220000
 SUMMARY:GMAT (work day): warm-up + finish rewritten lessons
-DESCRIPTION:After your 11-8 shift. 5-min warm-up\, then finish whichever of these you have not done yet: the new part of the counting and probability lesson\, the rewritten factors lesson\, the rewritten percent and ratio lesson. These all come before the timed set of medium questions.
+DESCRIPTION:After your 12-9 shift. 5-min warm-up\, then finish whichever of these you have not done yet: the new part of the counting and probability lesson\, the rewritten factors lesson\, the rewritten percent and ratio lesson. These all come before the timed set of medium questions.
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:GMAT block in 15 min
@@ -190,7 +190,7 @@ SEQUENCE:1
 DTSTART;TZID=America/Chicago:20261224T160000
 DTEND;TZID=America/Chicago:20261224T173000
 SUMMARY:GMAT: warm-up + first timed set of medium questions (flexible)
-DESCRIPTION:Parents' day. Slide to any 90-minute window 2-6 PM or evening. 5-min warm-up\, then the first timed set of medium questions (about 39 minutes\, no pausing). Then review every miss in the Review my misses card.
+DESCRIPTION:Parents' day. Slide to any 90-minute window 2-6 PM or evening. 5-min warm-up\, then the first timed set of medium questions (11 questions\, 24 minutes\, no pausing). Then review every miss in the Review my misses card.
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:GMAT block in 15 min
@@ -216,7 +216,7 @@ DTSTAMP:20261218T070000Z
 DTSTART;TZID=America/Chicago:20261226T140000
 DTEND;TZID=America/Chicago:20261226T150000
 SUMMARY:GMAT 1/2: warm-up + second timed set of medium questions (flexible)
-DESCRIPTION:5-min warm-up\, then the second timed set of medium questions (about 39 minutes\, no pausing). Then review every miss. Slide if plans change.
+DESCRIPTION:5-min warm-up\, then the second timed set of medium questions (16 questions\, 34 minutes\, no pausing). Then review every miss. Slide if plans change.
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:GMAT block in 15 min
@@ -267,8 +267,8 @@ UID:gmat-holiday-18@local
 DTSTAMP:20261218T070000Z
 DTSTART;TZID=America/Chicago:20261228T140000
 DTEND;TZID=America/Chicago:20261228T150000
-SUMMARY:GMAT 1/2: first gate set\, 21 new questions (flexible)
-DESCRIPTION:21 new questions\, 45 minutes\, no pausing. Claude loads it first. The lessons on probability\, counting\, work rates\, weighted averages and average speed come before it.
+SUMMARY:GMAT 1/2: first gate set\, 16 new questions (flexible)
+DESCRIPTION:16 new questions\, 34 minutes\, no pausing. Claude loads it first. The lessons on probability\, counting\, work rates\, weighted averages and average speed come before it.
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:GMAT block in 15 min
