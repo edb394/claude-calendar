@@ -171,9 +171,10 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gmat-holiday-11@local
-DTSTAMP:20261218T070000Z
-DTSTART;TZID=America/Chicago:20261223T210000
-DTEND;TZID=America/Chicago:20261223T213000
+DTSTAMP:20261223T033500Z
+SEQUENCE:1
+DTSTART;TZID=America/Chicago:20261223T213000
+DTEND;TZID=America/Chicago:20261223T220000
 SUMMARY:GMAT (work day): warm-up + finish rewritten lessons
 DESCRIPTION:After your 11-8 shift. 5-min warm-up\, then finish whichever of these you have not done yet: the new part of the counting and probability lesson\, the rewritten factors lesson\, the rewritten percent and ratio lesson. These all come before the timed set of medium questions.
 BEGIN:VALARM
@@ -184,9 +185,10 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gmat-holiday-12@local
-DTSTAMP:20261218T070000Z
-DTSTART;TZID=America/Chicago:20261224T140000
-DTEND;TZID=America/Chicago:20261224T153000
+DTSTAMP:20261223T033500Z
+SEQUENCE:1
+DTSTART;TZID=America/Chicago:20261224T160000
+DTEND;TZID=America/Chicago:20261224T173000
 SUMMARY:GMAT: warm-up + first timed set of medium questions (flexible)
 DESCRIPTION:Parents' day. Slide to any 90-minute window 2-6 PM or evening. 5-min warm-up\, then the first timed set of medium questions (about 39 minutes\, no pausing). Then review every miss in the Review my misses card.
 BEGIN:VALARM
@@ -327,9 +329,10 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gmat-holiday-23@local
-DTSTAMP:20261218T070000Z
-DTSTART;TZID=America/Chicago:20261231T140000
-DTEND;TZID=America/Chicago:20261231T143000
+DTSTAMP:20261223T033500Z
+SEQUENCE:1
+DTSTART;TZID=America/Chicago:20261231T184500
+DTEND;TZID=America/Chicago:20261231T191500
 SUMMARY:GMAT: warm-up + look at the week's numbers (flexible)
 DESCRIPTION:5-min warm-up\, then go through the week's numbers with Claude (timed sets\, gate set\, topics still slow). Then enjoy NYE.
 BEGIN:VALARM
@@ -443,35 +446,12 @@ TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:pack-dallas-trip-20261222@local
-DTSTAMP:20261222T202500Z
-DTSTART;TZID=America/Chicago:20261222T183000
-DTEND;TZID=America/Chicago:20261222T193000
-SUMMARY:Pack for Dallas trip
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Packing in 15 min
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:essay-outline-20261223@local
-DTSTAMP:20261223T032500Z
-DTSTART;TZID=America/Chicago:20261223T220000
-DTEND;TZID=America/Chicago:20261223T224500
-SUMMARY:Substack essay: pick topic + outline
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Essay block in 15 min
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:essay-draft-1-20261226@local
-DTSTAMP:20261223T032500Z
+DTSTAMP:20261223T033500Z
+SEQUENCE:1
 DTSTART;TZID=America/Chicago:20261226T171500
-DTEND;TZID=America/Chicago:20261226T184500
-SUMMARY:Substack essay: draft, first half
+DTEND;TZID=America/Chicago:20261226T190000
+SUMMARY:Substack essay: pick topic + outline\, then start the draft
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Essay block in 15 min
@@ -535,6 +515,30 @@ SUMMARY:Substack essay: final read + publish
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Essay block in 15 min
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pack-tonight-20261222@local
+DTSTAMP:20261223T033500Z
+DTSTART;TZID=America/Chicago:20261222T224500
+DTEND;TZID=America/Chicago:20261222T234500
+SUMMARY:Pack for Dallas trip
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Packing in 15 min
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pack-finish-20261223@local
+DTSTAMP:20261223T033500Z
+DTSTART;TZID=America/Chicago:20261223T220000
+DTEND;TZID=America/Chicago:20261223T223000
+SUMMARY:Finish packing (Uber 5:40 AM)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Packing in 15 min
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
