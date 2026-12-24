@@ -209,15 +209,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gmat-holiday-12@local
-DTSTAMP:20261223T080000Z
-SEQUENCE:2
+DTSTAMP:20261224T085500Z
+SEQUENCE:3
 DTSTART;TZID=America/Chicago:20261224T160000
 DTEND;TZID=America/Chicago:20261224T170000
-SUMMARY:GMAT (travel day): finish the factors lesson (flexible)
-DESCRIPTIO
- N:About 50 minutes: finish the rewritten factors lesson. Nothing else. If
-  this slips\, it moves to Monday morning and the 21-question set starts l
- ater that day.
+SUMMARY:GMAT (travel day): factors lesson (flexible)
+DESCRIPTION:One hour on the factors lesson\, from the start. Stop when the
+  hour is up: whatever is left moves to Monday morning and the 21-question
+  set starts later that day.
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:GMAT block in 15 min
