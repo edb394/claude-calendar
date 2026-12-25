@@ -260,7 +260,7 @@ DTSTART;TZID=America/Chicago:20261227T140000
 DTEND;TZID=America/Chicago:20261227T150000
 SUMMARY:GMAT: first timed set of medium questions + redo the misses (flexi
  ble)
-DESCRIPTION:9 questions\, 20 minutes\, no pausing. Then redo every quest
+DESCRIPTION:9 questions\, 19 minutes\, no pausing. Then redo every quest
  ion you missed or took over 2:15 on. Nothing else. If this slips\, it m
  oves to Monday morning and the 21-question set starts later that day.
 BEGIN:VALARM
@@ -339,7 +339,7 @@ DTSTART;TZID=America/Chicago:20261229T140000
 DTEND;TZID=America/Chicago:20261229T150000
 SUMMARY:GMAT: Exam 1 question 17\, then counting practice
 DESCRIPTION:Redo Exam 1 question 17 (the committee table question). Then t
- imed counting and probability practice: 9 questions\, 20 minutes. Then go
+ imed counting and probability practice: 9 questions\, 19 minutes. Then go
   over its misses.
 BEGIN:VALARM
 ACTION:DISPLAY
