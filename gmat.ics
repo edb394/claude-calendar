@@ -254,16 +254,32 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gmat-holiday-16@local
-DTSTAMP:20261223T080000Z
+DTSTAMP:20261225T085500Z
+SEQUENCE:1
 DTSTART;TZID=America/Chicago:20261227T140000
 DTEND;TZID=America/Chicago:20261227T150000
 SUMMARY:GMAT: first timed set of medium questions + redo the misses (flexi
  ble)
-DESCRIPTION:11 questions\, 24 minutes\, no pausing. Then redo every 
- question you missed or took over 2:15 on. Nothing else. If this slips\, i
- t moves to Monday morning and the 21-question set starts later that day.
-
- BEGIN:VALARM
+DESCRIPTION:9 questions\, 20 minutes\, no pausing. Then redo every quest
+ ion you missed or took over 2:15 on. Nothing else. If this slips\, it m
+ oves to Monday morning and the 21-question set starts later that day.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:GMAT block in 15 min
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gmat-holiday-33@local
+DTSTAMP:20261225T085500Z
+SEQUENCE:1
+DTSTART;TZID=America/Chicago:20261228T110000
+DTEND;TZID=America/Chicago:20261228T124500
+SUMMARY:GMAT: factors lesson and 1 new whole-number equations page
+DESCRIPTION:The factors lesson\, then the 1 new page at the end of the w
+ hole-number equations lesson. The 21-question set is at 3:20 this after
+ noon.
+BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:GMAT block in 15 min
 TRIGGER:-PT15M
@@ -271,16 +287,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gmat-holiday-18@local
-DTSTAMP:20261223T080000Z
-DTSTART;TZID=America/Chicago:20261228T110000
-DTEND;TZID=America/Chicago:20261228T124500
-SUMMARY:GMAT: 1 new page in the whole-number equations lesson\, then the 2
- 1-question set
-DESCRIPTION:Read the 1 new page at the end of the whole-nu
- mber equations lesson. Then 21 new questions\, 45 minutes\, no pausing. T
- hen go over every question you missed or took over 2:15 on. If anything f
- rom Thursday\, Saturday or Sunday is not done\, do that first and take th
- e set later today.
+DTSTAMP:20261225T085500Z
+SEQUENCE:1
+DTSTART;TZID=America/Chicago:20261228T152000
+DTEND;TZID=America/Chicago:20261228T170500
+SUMMARY:GMAT: 21-question set
+DESCRIPTION:21 new questions\, 45 minutes\, no pausing. Then go over eve
+ ry question you missed or took over 2:15 on. The factors and percent le
+ ssons come first\; if either is not done\, finish it before starting.
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:GMAT block in 15 min
@@ -304,7 +318,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gmat-holiday-20@local
-DTSTAMP:20261223T080000Z
+DTSTAMP:20261225T085500Z
+SEQUENCE:1
 DTSTART;TZID=America/Chicago:20261229T110000
 DTEND;TZID=America/Chicago:20261229T121500
 SUMMARY:GMAT: second timed set of medium questions + its misses
