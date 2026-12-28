@@ -385,13 +385,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gmat-holiday-28@local
-SEQUENCE:1
-DTSTAMP:20261228T193500Z
-DTSTART;TZID=America/Chicago:20261228T161000
-DTEND;TZID=America/Chicago:20261228T170000
-SUMMARY:GMAT: start the square roots lesson
-DESCRIPTION:Get as far as you can. The app saves your place\, and you finis
- h it Wednesday at 10:30.
+SEQUENCE:2
+DTSTAMP:20261228T232500Z
+DTSTART;TZID=America/Chicago:20261228T172000
+DTEND;TZID=America/Chicago:20261228T183000
+SUMMARY:GMAT: square roots lesson
+DESCRIPTION:The whole lesson with its practice questions. The app saves you
+ r place.
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Get as far as you can. The app saves your place\, and you finis
@@ -479,15 +479,16 @@ TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:gmat-holiday-35@local
+UID:essay-notes-20261228@local
+DTSTAMP:20261228T232500Z
 SEQUENCE:0
-DTSTAMP:20261228T193500Z
-DTSTART;TZID=America/Chicago:20261230T103000
-DTEND;TZID=America/Chicago:20261230T110000
-SUMMARY:GMAT: finish the square roots lesson
+DTSTART;TZID=America/Chicago:20261228T200000
+DTEND;TZID=America/Chicago:20261228T204500
+SUMMARY:Essay: notes only
+DESCRIPTION:main point and rough order
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Pick up where you left off\, then do its practice questions.
+DESCRIPTION:Essay block in 15 min
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
