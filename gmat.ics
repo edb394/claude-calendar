@@ -306,16 +306,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gmat-holiday-21@local
-DTSTAMP:20261228T193500Z
-SEQUENCE:2
+DTSTAMP:20261229T220000Z
+SEQUENCE:3
 DTSTART;TZID=America/Chicago:20261229T154500
-DTEND;TZID=America/Chicago:20261229T173000
-SUMMARY:GMAT: new part of the counting lesson\, Exam 1 question 17\, counti
- ng practice
-DESCRIPTION:First read the new part of the counting and probability lesson 
- in one sitting (about 40 minutes). Then redo Exam 1 question 17 (the commi
- ttee table question). Then timed counting practice: 9 questions\, 20 minut
- es\, and go over its misses.
+DTEND;TZID=America/Chicago:20261229T160000
+SUMMARY:GMAT: new part of the counting lesson\, Exam 1 question 17
+DESCRIPTION:Read the new part of the counting and probability lesson. Then 
+ redo Exam 1 question 17 (the committee table question).
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:GMAT block in 15 min
@@ -426,10 +423,10 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:essay-edits-2-20261229@local
-SEQUENCE:2
-DTSTAMP:20261229T173200Z
-DTSTART;TZID=America/Chicago:20261229T130000
-DTEND;TZID=America/Chicago:20261229T153000
+SEQUENCE:3
+DTSTAMP:20261229T220000Z
+DTSTART;TZID=America/Chicago:20261229T200000
+DTEND;TZID=America/Chicago:20261229T220000
 SUMMARY:Essay: rough draft
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -489,6 +486,21 @@ DESCRIPTION:main point and rough order
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Essay block in 15 min
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gmat-holiday-36@local
+DTSTAMP:20261229T220000Z
+SEQUENCE:0
+DTSTART;TZID=America/Chicago:20261230T143000
+DTEND;TZID=America/Chicago:20261230T150000
+SUMMARY:GMAT: counting practice
+DESCRIPTION:Timed counting practice: 9 questions\, 20 minutes. Then go over
+  its misses.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:GMAT block in 15 min
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
