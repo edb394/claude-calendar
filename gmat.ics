@@ -297,10 +297,10 @@ SEQUENCE:3
 DTSTART;TZID=America/Chicago:20261230T121500
 DTEND;TZID=America/Chicago:20261230T133000
 SUMMARY:GMAT: second timed set of medium questions
-DESCRIPTION:18 questions\, 39 minutes\, no pausing.
+DESCRIPTION:21 questions\, 45 minutes\, no pausing.
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:18 questions\, 39 minutes\, no pausing.
+DESCRIPTION:21 questions\, 45 minutes\, no pausing.
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
