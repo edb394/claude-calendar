@@ -296,7 +296,7 @@ DTSTAMP:20261228T193500Z
 SEQUENCE:3
 DTSTART;TZID=America/Chicago:20261230T121500
 DTEND;TZID=America/Chicago:20261230T133000
-SUMMARY:GMAT: second timed set of medium questions
+SUMMARY:GMAT: second 21-question set
 DESCRIPTION:21 questions\, 45 minutes\, no pausing.
 BEGIN:VALARM
 ACTION:DISPLAY
